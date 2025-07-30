@@ -1,6 +1,6 @@
-* This is how StoreDash’s Redux state will be structured.
+* This is how _StoreDash’s_ Redux state will be structured.
 
-It's state will be kept **normalized**, storing all entities by their IDs for easy lookups and updates.
+* It's state will be kept **normalized**, storing all entities by their IDs for easy lookups and updates.
 
 ```js
 {
