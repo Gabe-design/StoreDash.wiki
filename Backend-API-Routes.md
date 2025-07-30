@@ -19,14 +19,15 @@
 
 
 
-## Notes
+## Products
 | Method         | Endpoint                             | Description                         | Expected Response Example (JSON)
 |----------------|--------------------------------------|-----------------------------------  |---------------------------------------------|
-| GET            | /api/notebooks/:notebookId/notes     | List all notes for current user     | { "notes": [ { "id": 1, "title": "Meeting", "content": "...", "created_at": "...", "updated_at": "..." }, ... ] }
-| POST           | /api/notebooks/:notebookId/notes     | Create a new note within notebook   | { "note": { "id": 2, "title": "New Note", "content": "...", "created_at": "...", "updated_at": "..." } }
-| GET            | /api/notes/:id                       | Get a single note with (tasks/tags) | { "note": { "id": 1, "title": "Meeting", "content": "...", "tasks": [ ... ], "tags": [ ... ] } }
-| PUT            | /api/notes/:id                       | Update note (title/name)            | { "note": { "id": 1, "title": "Updated", "content": "...", "updated_at": "..." } }
-| DELETE         | /api/notes/:id                       | Delete a note                       | { "message": "Note deleted." }
+| GET            | /api/products     | List all products for current store   | { "products": [ { "id": 1, "title": "Tee", "price": "15", "description": "...", "image_url": "...", "tags"["shirt", "summer"], "store_id": 1}, ...] }
+| POST           | /api/products     | Create a new product                  | { "products": [ { "id": 2, "title": "Mug", "price": "10", "description": "...", "image_url": "...", "tags"["mug"], "store_id": 1}}
+| GET            | /api/products/:id | Get a single product                  | { "products": { "id": 1, "title": "Tee", ...}}              
+| PUT            | /api/products/:id | Update product by id                  | { "products": { "id": 1, "title": "Updated Tee", ...}}
+
+| DELETE         | /api/products/:id | Delete a product by id                | {"message": "Product Deleted."}
 
 
 
