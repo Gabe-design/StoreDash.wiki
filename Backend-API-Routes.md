@@ -26,7 +26,6 @@
 | POST           | /api/products     | Create a new product                  | { "products": [ { "id": 2, "title": "Mug", "price": "10", "description": "...", "image_url": "...", "tags"["mug"], "store_id": 1}}
 | GET            | /api/products/:id | Get a single product                  | { "products": { "id": 1, "title": "Tee", ...}}              
 | PUT            | /api/products/:id | Update product by id                  | { "products": { "id": 1, "title": "Updated Tee", ...}}
-
 | DELETE         | /api/products/:id | Delete a product by id                | {"message": "Product Deleted."}
 
 
