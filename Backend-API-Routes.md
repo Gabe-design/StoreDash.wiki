@@ -30,13 +30,14 @@
 
 
 
-## Tasks
+## Orders
 | Method         | Endpoint                             | Description                         |Expected Response Example (JSON)
 |----------------|--------------------------------------|-----------------------------------  |--------------------------------------------------------|
-| GET            | /api/tasks                           | List all tasks for current user     | { "tasks": [ { "id": 1, "content": "Buy milk", "is_complete": false, "note_id": 2 }, ... ] }
-| POST           | /api/notes/:noteId/tasks             | Create a new task for note          | { "task": { "id": 3, "content": "Call Bob", "is_complete": false, "note_id": 2 } }
-| PUT            | /api/tasks/:id                       | Update a task (content/status)      | { "task": { "id": 3, "content": "Call Alice", "is_complete": true } }
-| DELETE         | /api/tasks/:id                       | Delete a task                       |{ "message": "Task deleted." }
+| GET            | /api/orders     | List all orders for current user's store | { "orders": [ { "id": 1, "buyer_name": "Alice", "buyer_email": "a@email.com", "status": "pending", "created_at": "...", "products": [...]}, ... ] }
+| POST           | /api/orders     | Create a new order (public storefront)   | { "orders": { "id": 2, "buyer_name": "Bob", "buyer_email": "bob@email.com", "status": "pending", "created_at": "...", "products": [...]}}
+| GET            | /api/orders/:id | Get a single order                       | { "orders": { "id": 1, "buyer_name": "Alice", ...}}
+| PUT            | /api/orders/:id | Update order status                      | { "orders": { "id": 1, "status": "fulfilled" }} 
+| DELETE         | /api/orders/:id | Delete an order                          |{ "message": "Order Deleted." }
 
 
 
