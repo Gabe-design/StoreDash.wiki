@@ -30,10 +30,13 @@
 * Users should be able to update the status of an order (e.g., pending, fulfilled).
 * Users should be able to delete/cancel orders if needed.
 
+***
+
 ## Public Storefront Page
 * Visitors should be able to view a store’s public page with products and store details.
 * Visitors should be able to submit an order via a simple form (creates an order, no real payment).
 
+***
 
 ## Image Uploads
 * Users should be able to upload images for store logos.
