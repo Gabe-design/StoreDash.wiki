@@ -35,7 +35,7 @@
 * As a user, I want to upload product images so that customers can see what they are buying.
 
 
-## Filtering & Search (Bonus)
+## Bonus: Filter & Search
 * As a user, I want to filter my products by tag or keyword so that I can quickly find or manage specific items.
 * As a user, I want to search products by name so that I can locate them easily in my dashboard.
 
