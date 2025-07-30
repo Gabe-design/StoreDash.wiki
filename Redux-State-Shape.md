@@ -1,4 +1,4 @@
-This is how StoreDash’s Redux state will be structured.
+* This is how StoreDash’s Redux state will be structured.
 
 `It's state will be kept normalized, storing all entities by their IDs for easy lookups and updates.`
 
