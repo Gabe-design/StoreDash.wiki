@@ -42,7 +42,7 @@
 
 
 
-## Public Storfront
+## Public Storefront
 | Method         | Endpoint                             | Description                         |Expected Response Example (JSON)
 |----------------|--------------------------------------|-----------------------------------  |------------------------------------------|
 | GET            | /api/public/stores/:storeName        | Get public store and products      | { "store": { "id": 1, "name": "Store Dash", ...}, "products": [{"id": 1, "title": "Tee", ...}, ...]}
