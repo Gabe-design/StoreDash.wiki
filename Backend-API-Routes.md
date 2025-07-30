@@ -42,23 +42,18 @@
 
 
 
-## Tags
+## Public Storfront
 | Method         | Endpoint                             | Description                         |Expected Response Example (JSON)
 |----------------|--------------------------------------|-----------------------------------  |------------------------------------------|
-| GET            | /api/tags                            | List all tags for current user      | { "tags": [ { "id": 1, "name": "urgent" }, ... ] }
-| POST           | /api/tags                            | Create a new tag                    | { "tag": { "id": 2, "name": "work" } }
-| PUT            | /api/tags/:id                        | Update tag name                     | { "tag": { "id": 2, "name": "personal" } }
-| DELETE         | /api/tags/:id                        | Delete a tag                        | { "message": "Tag deleted." }
+| GET            | /api/public/stores/:storeName        | Get public store and products      | { "store": { "id": 1, "name": "Store Dash", ...}, "products": [{"id": 1, "title": "Tee", ...}, ...]}
 
 
 
 
-## Tagging notes
+## Images
 | Method         | Endpoint                             | Description                         | Expected Response Example (JSON)
 |----------------|--------------------------------------|-----------------------------------  |-------------------------------------------|
-| POST           | /api/notes/:noteId/tags/:tagId       | Add tag to note                     | { "message": "Tag added to note." }
-| DELETE         | /api/notes/:noteId/tags/:tagId       | Remove tag from note                | { "message": "Tag removed from note." }
-
+| POST           | /api/images/upload       | Upload image (logo/product)  | { "url": "/uploads/product1.jpg }
 
 
 
@@ -70,15 +65,15 @@
 ## Filtering and Searching
 | Method         | Endpoint                                | Description                       | Expected Response Example (JSON)
 |----------------|-----------------------------------------|-----------------------------------|-------------------------------------|
-| GET            | /api/notes?tag=...&notenook=...         | Filter notes by tag/notebook      | { "notes": [ ... ] }
-| GET            | /api/notes/search?q=...                 | Search note by keyword            | { "notes": [ ... ] }
+| GET            | /api/products?tag=...        | Filter products by tag      | { "products": [ ... ] }
+| GET            | /api/oders?status=...        | Filter orders by status     | { "orders": [ ... ] }
+| GET            | /api/products/search?q=...   | Search products by keyword  | { "products": [ ... ] }
 ---
 ## Things to note
-- All routes require authentication and are scoped for the current user
-- Nested routes (notes within notebooks) clarify resource relationships
-- Tagging is managed via dedicated endpoints and for adding/removing tags from notes
-- Filtering and search query parameters
+- All routes require authentication unless noted (e.g., public storefront, public order POST).
+- Nested and resourceful routes clarify resource relationships.
+- Filtering/search use query parameters.- Filtering and search query parameters
 - All responses use JSON.
-- On errors, return a JSON object with an error or message field and an appropriate HTTP status code (e.g., 400, 401, 404)
-- For lists, return arrays under a plural key (e.g., "notes": [...]).
-- For single resources, return an object under a singular key (e.g., "note": {...}).
+- On errors, return a JSON object with an error or message field and an appropriate HTTP status code (e.g., 400, 401, 404).
+- Lists return arrays under plural keys, single objects under singular keys.
+
