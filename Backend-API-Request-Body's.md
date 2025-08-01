@@ -48,7 +48,7 @@
 ## Images
 | Method         | Endpoint                             | Request Body Example
 |----------------|--------------------------------------|-------------------------------------------|
-| Post| /api/images/upload       | (multipart/form-data with image file)
+| Post| /api/images/upload       | (selected Image File, field: image)
 
 ---
 
