@@ -1,1 +1,1 @@
-Welcome to the StoreSnap wiki!
+Welcome to the StoreDash wiki!
