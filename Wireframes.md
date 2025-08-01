@@ -1,4 +1,5 @@
-<img width="1542" height="1254" alt="Landing Page (Public_Home)" src="https://github.com/user-attachments/assets/e75b6be3-5726-4165-9c0b-8616ab664e65" />
+
+<img width="1542" height="1254" alt="Landing Page (Public_Home)" src="https://github.com/user-attachments/assets/58fcb999-9603-479a-8f11-5268df8b7872" />
 <img width="1478" height="1126" alt="Login_Sign Up Page" src="https://github.com/user-attachments/assets/02f8eb4b-5f12-4c8b-88a0-3296534e4fff" />
 <img width="1478" height="1126" alt="Login_Sign Up Page copy" src="https://github.com/user-attachments/assets/51359826-7dfd-4a04-82a4-855ba3d66b57" />
 <img width="1422" height="1204" alt="Dashboard Home" src="https://github.com/user-attachments/assets/b7288853-31f8-4fa4-af28-2a1d19525162" />
