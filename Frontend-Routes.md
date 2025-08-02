@@ -34,11 +34,3 @@
 | /store/:storeName/order              | `PublicOrderForm` | Public order submission form (optional)                |
 
 ---
-
-### Bonus/Utility
-
-| Path            | Component      | Description                        |
-|-----------------|----------------|------------------------------------|
-| /demo           | `DemoLogin`    | Demo login (optional)              |
-| /not-found      | `NotFoundPAge`     | 404 page for invalid routes    |
-
