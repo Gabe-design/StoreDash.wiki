@@ -10,7 +10,7 @@
 
 ***
 
-## Storefront Customization
+## Storefront
 * Users should be able to create and edit their store name.
 * Users should be able to upload and update their store logo.
 * Users should be able to set and change their store’s theme color.
