@@ -5,6 +5,8 @@
 * Users should be able to register a new account.
 * Users should be able to log in and log out.
 * Users should have secure sessions for their account.
+* Visitors should be able to view a store’s public page with products and store details.
+* Visitors should be able to submit an order via a simple form (creates an order, no real payment).
 
 ***
 
@@ -13,6 +15,8 @@
 * Users should be able to upload and update their store logo.
 * Users should be able to set and change their store’s theme color.
 * Users should be able to add and edit their store description.
+* Users should be able to upload images for store logos.
+* Users should be able to upload images for products.
 
 ***
 
@@ -29,18 +33,6 @@
 * Users should be able to see order details, including buyer information and products ordered.
 * Users should be able to update the status of an order (e.g., pending, fulfilled).
 * Users should be able to delete/cancel orders if needed.
-
-***
-
-## Public Storefront Page
-* Visitors should be able to view a store’s public page with products and store details.
-* Visitors should be able to submit an order via a simple form (creates an order, no real payment).
-
-***
-
-## Image Uploads
-* Users should be able to upload images for store logos.
-* Users should be able to upload images for products.
 
 ***
 
