@@ -44,7 +44,7 @@
 
 ## Public Storefront
 | Method         | Endpoint                             | Description                         |Expected Response Example (JSON)
-|----------------|--------------------------------------|-----------------------------------  |------------------------------------------|
+|----------------|--------------------------------------|-----------------------------------  |--------------------------------------------------------|
 | GET            | /api/public/stores/:storeName        | Get public store and products      | { "store": { "id": 1, "name": "Store Dash", ...}, "products": [{"id": 1, "title": "Tee", ...}, ...]}
 
 
@@ -52,12 +52,13 @@
 
 ## Images
 | Method         | Endpoint                             | Description                         | Expected Response Example (JSON)
-|----------------|--------------------------------------|-----------------------------------  |-------------------------------------------|
+|----------------|--------------------------------------|-----------------------------------  |--------------------------------------------------------|
 | POST           | /api/images/upload       | Upload image (logo/product)  | { "url": "/uploads/product1.jpg }
 
 
 ## Public Storefront Filter & Search
 | Method         | Endpoint                                | Description                       | Expected Response Example (JSON)
+|----------------|--------------------------------------|-----------------------------------  |--------------------------------------------------------|
 | GET            | /api/public/stores/:storeName?tag=summer        | Get public store and filter products by tag      | { "store": {...}, "products": [ ... ] }
 
 
