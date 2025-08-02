@@ -28,7 +28,8 @@
 
 | Path                                 | Component       | Description                          |
 |--------------------------------------|----------------|--------------------------------------|
-| /store/:storeName   | `NoteForm`     | `PublicStore`    |Public storefront page with products  |
+| /store/:storeName       | `PublicStore`    |Public storefront page with products  |
+| /store/:storeName?tag=tshirt| `PublicStore`    |Shows only products tagged “tshirt” |
 | /store/:storeName/product/:productId | `PublicProduct`|Public product detail view (optional)             |
 | /store/:storeName/order              | `PublicOrderForm` | Public order submission form (optional)                |
 
