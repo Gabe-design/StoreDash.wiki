@@ -18,6 +18,9 @@
 * As a user, I want to upload a store logo so that my storefront looks branded.
 * As a user, I want to upload product images so that customers can see what they are buying.
 
+## Public Storefront filter & search
+* As a user, I want to filter products by tag so I can easily find items that match my interest.
+
 ## Product Managment
 * As a user, I want to view all my products so that I can easily manage my inventory.
 * As a user, I want to create new products with a name, description, price, image, and tags so that customers can see what I sell.
