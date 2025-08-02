@@ -50,6 +50,11 @@
 |----------------|--------------------------------------|-------------------------------------------|
 | Post| /api/images/upload       | (multipart/form-data, field: image, the selected image file)
 
+## Public Storefront Filter & Search
+| Method         | Endpoint                             | Request Body Example
+|----------------|--------------------------------------|-------------------------------------------|
+| GET | /api/public/stores/:storeName?tag=tshirt      | _No request body(uses query params)_
+
 ---
 
 # *Bonus Features*
