@@ -16,7 +16,7 @@
 | GET            | /api/stores/me | Get current user's store     | { "store": { "id": 1, "user_id": 1, "name": "Store Dash", "logo_url": "...", "theme_color"#123abc", "description": "Cool shop!"}}
 | POST           | /api/stores | Create a store                  | { "store": { "id": 1, "user_id": 1, "name": "Store Dash", "logo_url": "...", "theme_color"#123abc", "description": "Cool shop!"}}
 | PUT            | /api/stores/me  | Update current user's store | { "store": { "id": 1, "user_id": 1, "name": "Updated Name", "logo_url": "...", "theme_color"#0099ff", "description": "My new shop!"}}
-
+| DELETE| //api/stores/me  | Soft-delete (archive) store | { "message": "Store archived." }
 
 
 ## Products
@@ -39,6 +39,14 @@
 | PUT            | /api/orders/:id | Update order status                      | { "orders": { "id": 1, "status": "fulfilled" }} 
 | DELETE         | /api/orders/:id | Delete an order                          |{ "message": "Order Deleted." }
 
+
+## Reviews
+| Method         | Endpoint            | Description                             | Expected Response Example (JSON)
+|----------------|---------------------|-----------------------------------------|-------------------------------------------|
+| POST   | /api/reviews | Create a review     | { "review": { ... } }
+| GET   | /api/reviews/product/:product_id | Get all reviews for a product                  | { "reviews": [ ... ] }
+| PUT            | /api/reviews/:id  | Update a review (by author) |{ "review": { ... } }
+| DELETE  | /api/reviews/:id  | Delete a review (by author) | { "message": "Review deleted." }
 
 
 
