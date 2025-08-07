@@ -21,6 +21,7 @@
 | /dashboard/products/:productId/edit           | `ProductForm`    | Edit existing product     |
 | /dashboard/orders    | `OrderList`            | List of all store orders    |
 | /dashboard/orders/:orderId | `OrderDetails`   | View order details and status     |
+| /dashboard/reviews | ReviewList | List and manage reviews for user’s products
 
 ---
 
@@ -34,3 +35,12 @@
 | /store/:storeName/order              | `PublicOrderForm` | Public order submission form (optional)                |
 
 ---
+
+### Product Reviews
+
+| Path                                 | Component       | Description                          |
+|--------------------------------------|----------------|--------------------------------------|
+| /dashboard/products/:productId/reviews       | `ReviewList`   | List/manage reviews for user’s products  |
+| /dashboard/products/:productId/reviews/new   |`ReviewForm` | Create a review for a product |
+| /dashboard/reviews/:reviewId/edit | `ReviewForm`|Edit a review (by author)             |
+
