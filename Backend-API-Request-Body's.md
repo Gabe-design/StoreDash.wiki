@@ -15,6 +15,7 @@
 | GET            | /api/stores/me| _No request body_
 | POST           | /api/stores| { "name": "Store Dash", "logo_url": "/uploads/logo.png", "theme_color": "#123abc", "description": "Cool shop!" }
 | PUT            | /api/stores/me  | { "name": "Updated Name", "logo_url": "/uploads/logo2.png", "theme_color": "#0099ff", "description": "My new shop!" }
+| DELETE | /api/stores/me  | _No request body; store is soft deleted_
 
 
 
@@ -37,6 +38,14 @@
 | GET            | /api/orders/:id                         | _No request body_
 | PUT            | /api/orders/:id                       | { "status": "fulfilled" }
 | DELETE         | /api/orders/:id                       | _No request body_
+
+## Reviews
+| Method         | Endpoint                             | Request Body Example
+|----------------|--------------------------------------|--------------------------------------------------------|
+| POST   | /api/reviews  | { "product_id": 2, "rating": 5, "comment": "Great mug!" }
+| Get   | /api/reviews/product/:productId            | _No request body_
+| PUT            | /api/reviews/:id                       | { "rating": 4, "comment": "Updated review text." }
+| DELETE         | /api/reviews/:id                       | _No request body_
 
 
 ## Public Storefront
@@ -65,12 +74,3 @@
 | GET            | /api/orders?status=...                 | _No request body(uses query params)_
 | GET            | /api/products/search?q=...                 | _No request body(uses query params)_
 ---
-## Things to note
-- GET routes never have a request body; use query parameters for any filters or search options.
-- POST and PUT routes require a JSON request body unless uploading files.
-- All routes require authentication unless noted (public storefront, public order POST).
-- Always use JSON format for request and response bodies unless uploading files.
-- On errors, return a JSON object with an error or message field and an appropriate HTTP status code (e.g., 400, 401, 404)
-- For lists, return arrays under a plural key (e.g., "products": [...]).
-- For single resources, return an object under a singular key (e.g., "product": {...}).
-
