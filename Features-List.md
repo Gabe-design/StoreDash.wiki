@@ -34,6 +34,12 @@
 * Users should be able to update the status of an order (e.g., pending, fulfilled).
 * Users should be able to delete/cancel orders if needed.
 
+## Public Reviews
+* Users can create a review for a product (rating, comment).
+* Users can read/retrieve all reviews for a product.
+* Users can update their own reviews.
+* Users can delete their own reviews.
+
 ***
 
 # Bonus: Filter & Search
